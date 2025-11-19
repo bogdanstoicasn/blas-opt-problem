@@ -1,0 +1,15 @@
+==1162343== Memcheck, a memory error detector
+==1162343== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==1162343== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==1162343== Command: ./src/tema3_neopt /export/home/acs/stud/m/mihai_bogdan.stoica/asc-public/assignments/3-optimizari/input/input_valgrind
+==1162343== 
+Run=./src/tema3_neopt: N=400: Time=16.727716
+==1162343== 
+==1162343== HEAP SUMMARY:
+==1162343==     in use at exit: 0 bytes in 0 blocks
+==1162343==   total heap usage: 14 allocs, 14 frees, 8,986,580 bytes allocated
+==1162343== 
+==1162343== All heap blocks were freed -- no leaks are possible
+==1162343== 
+==1162343== For lists of detected and suppressed errors, rerun with: -s
+==1162343== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
